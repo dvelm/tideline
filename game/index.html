@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tideline — a word game about holding a shore</title>
+<meta name="description" content="Tideline: drag across letter tiles to spell words and push back a rising sea. Ten waves to hold the sandbar.">
+<style>
+  html, body { margin: 0; height: 100%; background: #050d17; overflow: hidden; }
+  #view { display: block; width: 100vw; height: 100vh; cursor: grab; touch-action: none; }
+  #view:active { cursor: grabbing; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="view" width="1280" height="720" aria-label="Tideline, a word game played on a grid of letter tiles beside a rising sea"></canvas>
+<h1 class="sr">Tideline</h1>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
